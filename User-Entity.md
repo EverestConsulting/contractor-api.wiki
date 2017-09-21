@@ -1,6 +1,4 @@
 **User Entity Json Model:**
-
-	{
 	
 	"userId" : Integer,
 	
@@ -29,6 +27,4 @@
 	"created" : Timestamp,
 	
 	"lastModified" : Timestamp
-	
-	}
-	
+		
