@@ -121,7 +121,7 @@ Response: [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/
 
 
 * > Change Job
-    * Request
+    * Request:
 ```
 @PUT URL/job/{jobId}
 ```
@@ -129,6 +129,7 @@ Response: [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/
 @BODY [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
 ```
     * Response: 
+
     [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
 
 
