@@ -6,6 +6,7 @@
 {{ip}}/contractor-api/api/v1
 ```
 
+
 > Headers
 
 ```
@@ -14,123 +15,153 @@
 "Authorization" : "Bearer {{token}}"
 ```
 
+
+
 **Session Entry Points:**
 
 * > Login
+    * Request:
+    ```
+    @POST URL/login
+    ```
+    ```
+    @BODY 
 
-```
-@POST URL/login
-```
-```
-@BODY 
+    {
+    "email":"",
+    "password": ""
+    }
+    ```
 
-{
-"email":"",
-"password": ""
-}
-```
-```
-Response:
-{
-"token":"",
-"created":"",
-"validUntil":""
-}
-```
+    * Response:
+    ```
+    {
+    "token":"",
+    "created":"",
+    "validUntil":""
+    }
+    ```
+
+
+
 * > Logout
-```
-@DELETE URL/logout
-```
+    * Request:
+    ```
+    @DELETE URL/logout
+    ```
+
+    * Response:
+
+
 
 * > Password Reset
-```
-@POST URL/password-reset
-```
-```
-@BODY 
+    * Request:
+    ```
+    @POST URL/password-reset
+    ```
+    ```
+    @BODY 
 
-{
-"email":""
-}
-```
-```
-Response:
+    {
+    "email":""
+    }
+    ```
 
-```
+    * Response:
+
+
+
 
 *User Entry Points*
 
 * > Register User
-```
-@POST URL/user 
-```
-```
-@BODY [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
-```
-```
-Response: [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
-```
+    * Request
+    ```
+    @POST URL/user 
+    ```
+
+    `@BODY` [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+
+    * Response: 
+    [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+
+
+
 
 * > Get User
-```
-@GET URL/user
-```
-```
-Response: [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
-```
+    * Request
+    ```
+    @GET URL/user
+    ```
+
+    * Response: 
+    [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+
+
 
 * > Change User
-```
-@PUT URL/user/{userId}
-```
-```
-@BODY [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
-```
-```
-Response: [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
-```
+    * Request
+    ```
+    @PUT URL/user/{userId}
+    ```
+
+    `@BODY` [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+
+    * Response: 
+    [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+
+
 
 * > Delete User
-```
-@DELETE URL/user/{userId}
-```
-```
-Response: 
-```
+    * Request
+    ```
+    @DELETE URL/user/{userId}
+    ```
+
+    * Response: 
+
+
+
 
 *Job Entry Points*
 
 * > Create Job
-```
-@POST URL/job
-```
-```
-@BODY [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
-```
-```
-Response: [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
-```
+    * Request
+    ```
+    @POST URL/job
+    ```
+
+    `@BODY` [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+
+
+    * Response: 
+    [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+
+
 
 * > Get Job
     * Request
-```
-@GET URL/job
-```
+    ```
+    @GET URL/job
+    ```
+    
     * Response: 
     List<[Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)>
 
 
+
 * > Change Job
     * Request:
-```
-@PUT URL/job/{jobId}
-```
-```
-@BODY [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
-```
+    ```
+    @PUT URL/job/{jobId}
+    ```
+
+    `@BODY` [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+
     * Response: 
 
     [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+
 
 
 * > Delete User
