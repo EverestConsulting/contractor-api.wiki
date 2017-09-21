@@ -1,5 +1,4 @@
-**User Entity Json Model**
-	```
+**User Entity Json Model:**
 
 	{
 	
