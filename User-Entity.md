@@ -3,35 +3,33 @@
 
 	{
 	
-	"userId" : " ",
+	"userId" : Integer,
 	
-	"userName" : " ",
+	"firstName" : "String,
 	
-	"firstName" : " ",
+	"lastName" : String,
 	
-	"lastName" : " ",
+	"password" : String,
 	
-	"password" : " ",
+	"streetName" : String,
 	
-	"streetName" : " ",
+	"streetNumber" : String,
 	
-	"streetNumber" : " ",
+	"country" : String,
 	
-	"country" : " ",
+	"zipCode" : Integer,
 	
-	"zipCode" : " ",
+	"email" : String,
 	
-	"email" : " ",
+	"userRoleId" : Integer,
 	
-	"userRoleId" : " ",
+	"phoneNumber" : String,
 	
-	"phoneNumber" : " ",
+	"active" : Boolean,
 	
-	"active" : " ",
+	"created" : Timestamp,
 	
-	"created" : " ",
-	
-	"lastModified" : ""
+	"lastModified" : Timestamp
 	
 	}
 	
