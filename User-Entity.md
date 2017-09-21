@@ -1,5 +1,6 @@
 **User Entity Json Model**
 	```
+
 	{
 	
 	"userId" : " ",
