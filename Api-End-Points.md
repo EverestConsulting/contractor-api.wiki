@@ -112,28 +112,30 @@ Response: [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/
 ```
 
 * > Get Job
+    * Request
 ```
 @GET URL/job
 ```
-```
-Response: List<[Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)>
-```
+    * Response: 
+    List<[Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)>
+
 
 * > Change Job
+    * Request
 ```
 @PUT URL/job/{jobId}
 ```
 ```
 @BODY [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
 ```
-```
-Response: [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
-```
+    * Response: 
+    [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+
 
 * > Delete User
-```
-@DELETE URL/user/{jobId}
-```
-```
-Response: 
-```
+    * Request:
+    ```
+    @DELETE URL/user/{jobId}
+    ```
+    * Response: 
+
