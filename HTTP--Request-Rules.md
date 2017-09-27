@@ -19,9 +19,9 @@
 `/version-info`
 
 
-* All `@POST` Request **must** have valid Entity sent as json body.
+### * All `@POST` Request **must** have valid Entity sent as json body.
 
-* All `@PUT` Request **must** have valid Entity sent as json body and follow link rule: `/url/entityId` .
+### * All `@PUT` Request **must** have valid Entity sent as json body and follow link rule: `/url/entityId` .
 
-* All `@DELETE` request must follow link rule: `/url/entityId` .
+### * All `@DELETE` request must follow link rule: `/url/entityId` .
 
