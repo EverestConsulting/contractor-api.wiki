@@ -1,7 +1,7 @@
 ```
 {
-"token":"",
-"created":"",
-"validUntil":""
+"token":String,
+"created": long,
+"validUntil":long
 }
 ```
