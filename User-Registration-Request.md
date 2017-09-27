@@ -1,0 +1,10 @@
+```
+{
+"email":""
+"password":""
+"firstName":""
+"lastName":""
+"phoneNumber":""
+"userRole":"customer"
+}
+```
