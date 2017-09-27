@@ -1,0 +1,7 @@
+```
+{
+"token":"",
+"created":"",
+"validUntil":""
+}
+```
