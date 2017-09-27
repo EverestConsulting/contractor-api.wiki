@@ -1,4 +1,4 @@
-# Description of Response rules based on HTTP action against API:
+# Description of response rules based on HTTP actions against API:
 
 `@POST Request`
 
