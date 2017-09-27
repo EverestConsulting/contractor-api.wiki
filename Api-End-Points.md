@@ -69,7 +69,7 @@
     @POST URL/user 
     ```
 
-    `@BODY` [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+    `@BODY` [User Registration](https://github.com/EverestConsulting/contractor-api/wiki/User-Registration-Request)
 
     * Response: 
     [UserEntity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
