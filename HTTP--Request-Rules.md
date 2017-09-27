@@ -1,6 +1,6 @@
-Description of rules while performing api request:
+# Description of rules while performing api request:
 
-All requests must have following headers:
+* ### All requests **must** have following headers:
 
 `Accept`:`application/json`
 
@@ -8,7 +8,7 @@ All requests must have following headers:
 
 `Authorization` : `Bearer tokenReceivedWhilePerformingLogin`
 
-Requests available without `Authorization` header are :
+* ### Requests available without `Authorization` header are :
 
 `/login`
 
@@ -17,4 +17,11 @@ Requests available without `Authorization` header are :
 `/category`
 
 `/version-info`
+
+
+* All `@POST` Request **must** have valid Entity sent as json body.
+
+* All `@PUT` Request **must** have valid Entity sent as json body and follow link rule: `/url/entityId` .
+
+* All `@DELETE` request must follow link rule: `/url/entityId` .
 
