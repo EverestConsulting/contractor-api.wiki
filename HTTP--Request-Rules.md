@@ -14,5 +14,7 @@ Requests available without `Authorization` header are :
 
 `/password-reset`
 
-`category`
+`/category`
+
+`/version-info`
 
