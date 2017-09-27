@@ -1,3 +1,5 @@
-[Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+[Login Request](https://github.com/EverestConsulting/contractor-api/wiki/Login-Request)
 
-[User Entity](https://github.com/EverestConsulting/contractor-api/wiki/User-Entity)
+[Login Response](https://github.com/EverestConsulting/contractor-api/wiki/Login-Response)
+
+[User Registration](https://github.com/EverestConsulting/contractor-api/wiki/User-Registration-Request)
