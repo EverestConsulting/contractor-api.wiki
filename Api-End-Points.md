@@ -24,23 +24,12 @@
     ```
     @POST URL/login
     ```
-    ```
-    @BODY 
-
-    {
-    "email":"",
-    "password": ""
-    }
-    ```
+    
+    `@BODY`: [Login Request](https://github.com/EverestConsulting/contractor-api/wiki/Login-Request)
 
     * Response:
-    ```
-    {
-    "token":"",
-    "created":"",
-    "validUntil":""
-    }
-    ```
+    
+    [Login Response](https://github.com/EverestConsulting/contractor-api/wiki/Login-Response)
 
 
 
