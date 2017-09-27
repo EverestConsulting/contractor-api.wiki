@@ -1,3 +1,4 @@
+### All fields are mandatory.
 ```
 {
 "email":""
