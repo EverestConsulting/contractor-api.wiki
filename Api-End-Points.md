@@ -120,11 +120,11 @@
     @POST URL/job
     ```
 
-    `@BODY` [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+    `@BODY` [Job Model](https://github.com/EverestConsulting/contractor-api/wiki/JobModel)
 
 
     * Response: 
-    [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+    [Job Model](https://github.com/EverestConsulting/contractor-api/wiki/JobModel)
 
 
 
@@ -135,7 +135,7 @@
     ```
     
     * Response: 
-    List<[Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)>
+    [Job Model](https://github.com/EverestConsulting/contractor-api/wiki/JobModel)
 
 
 
@@ -145,18 +145,18 @@
     @PUT URL/job/{jobId}
     ```
 
-    `@BODY` [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+    `@BODY` [Job Model](https://github.com/EverestConsulting/contractor-api/wiki/JobModel)
 
     * Response: 
 
-    [Job Entity](https://github.com/EverestConsulting/contractor-api/wiki/Job-Entity)
+    [Job Model](https://github.com/EverestConsulting/contractor-api/wiki/JobModel)
 
 
 
-* > Delete User
+* > Delete Job
     * Request:
     ```
-    @DELETE URL/user/{jobId}
+    @DELETE URL/job/{jobId}
     ```
     * Response: 
 
