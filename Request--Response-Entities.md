@@ -5,3 +5,5 @@
 [User Registration](https://github.com/EverestConsulting/contractor-api/wiki/User-Registration-Request)
 
 [Error Response](https://github.com/EverestConsulting/contractor-api/wiki/Error-Response)
+
+[Job Model](https://github.com/EverestConsulting/contractor-api/wiki/JobModel)
